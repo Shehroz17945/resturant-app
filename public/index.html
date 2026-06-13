@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zaika Restaurant</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🍽️ Zaika</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-tag">Authentic Pakistani Cuisine</p>
+      <h1>Taste the True<br/><span>Zaika of Karachi</span></h1>
+      <p class="hero-sub">Fresh ingredients, traditional recipes, unforgettable flavors.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary">Explore Menu</a>
+        <a href="#reservation" class="btn-outline">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-img">🍛</div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section class="menu-section" id="menu">
+    <div class="section-header">
+      <p class="section-tag">Our Specialties</p>
+      <h2>Popular Dishes</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-emoji">🍖</div>
+        <h3>Karahi Gosht</h3>
+        <p>Tender mutton cooked in spicy tomato gravy</p>
+        <span class="price">Rs. 950</span>
+      </div>
+      <div class="menu-card">
+        <div class="menu-emoji">🍗</div>
+        <h3>Chicken Biryani</h3>
+        <p>Aromatic basmati rice with spiced chicken</p>
+        <span class="price">Rs. 550</span>
+      </div>
+      <div class="menu-card">
+        <div class="menu-emoji">🥘</div>
+        <h3>Daal Makhani</h3>
+        <p>Creamy black lentils slow cooked overnight</p>
+        <span class="price">Rs. 350</span>
+      </div>
+      <div class="menu-card">
+        <div class="menu-emoji">🫓</div>
+        <h3>Peshwari Naan</h3>
+        <p>Fluffy naan baked fresh in tandoor</p>
+        <span class="price">Rs. 80</span>
+      </div>
+      <div class="menu-card">
+        <div class="menu-emoji">🍢</div>
+        <h3>Seekh Kabab</h3>
+        <p>Minced beef kababs grilled on charcoal</p>
+        <span class="price">Rs. 480</span>
+      </div>
+      <div class="menu-card">
+        <div class="menu-emoji">🍮</div>
+        <h3>Kheer</h3>
+        <p>Classic rice pudding with cardamom & nuts</p>
+        <span class="price">Rs. 220</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section" id="about">
+    <div class="about-text">
+      <p class="section-tag">Our Story</p>
+      <h2>A Legacy of Flavor Since 1995</h2>
+      <p>Zaika Restaurant was born from a simple passion — sharing the rich, bold flavors of Pakistani home cooking with the world. For over 30 years, we have been serving Karachi's finest families with love in every dish.</p>
+      <div class="about-stats">
+        <div class="stat"><h3>30+</h3><p>Years of Service</p></div>
+        <div class="stat"><h3>50+</h3><p>Menu Items</p></div>
+        <div class="stat"><h3>1000+</h3><p>Happy Customers</p></div>
+      </div>
+    </div>
+    <div class="about-img">🏮</div>
+  </section>
+
+  <!-- RESERVATION SECTION -->
+  <section class="reservation-section" id="reservation">
+    <div class="section-header light">
+      <p class="section-tag">Book Online</p>
+      <h2>Reserve Your Table</h2>
+    </div>
+    <div class="form-container">
+      <div id="form-message"></div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="name" placeholder="Ali Hassan" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="ali@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="text" id="phone" placeholder="0300-1234567" />
+        </div>
+        <div class="form-group">
+          <label>Number of Guests</label>
+          <input type="number" id="guests" placeholder="2" min="1" max="20" />
+        </div>
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" id="date" />
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <input type="time" id="time" />
+        </div>
+        <div class="form-group full-width">
+          <label>Special Request (Optional)</label>
+          <textarea id="message" placeholder="Any special requests..."></textarea>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="bookTable()">Confirm Reservation</button>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="section-header">
+      <p class="section-tag">Find Us</p>
+      <h2>Contact & Location</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">📍<h4>Address</h4><p>Block 5, Clifton, Karachi</p></div>
+      <div class="contact-card">📞<h4>Phone</h4><p>021-3456-7890</p></div>
+      <div class="contact-card">🕐<h4>Hours</h4><p>12:00 PM – 12:00 AM</p></div>
+      <div class="contact-card">📧<h4>Email</h4><p>info@zaika.pk</p></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2024 Zaika Restaurant — Made with ❤️ in Karachi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
